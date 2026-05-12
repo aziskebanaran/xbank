@@ -1,0 +1,12 @@
+# Abaikan file pengunci
+LOCK
+*.lock
+
+# Abaikan file log sementara yang sering berubah cepat
+LOG
+LOG.old
+
+# Jangan abaikan file data utama (.ldb dan MANIFEST)
+!*.ldb
+!MANIFEST-*
+!CURRENT
