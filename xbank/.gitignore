@@ -1,0 +1,5 @@
+# .gitignore
+data/
+build/
+wallet.json
+*.log
